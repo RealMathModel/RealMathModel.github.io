@@ -174,7 +174,9 @@
               "resources": [
                 { "label": "Discrete Math Playlist — (Eng. Hasan Saleh)" , "href":"https://www.youtube.com/playlist?list=PLVzhK3iGluZE","type": "external", "icon": "fa-solid fa-circle-play" },
                 { "label": "Discrete Math Summary (Part 1) ", "href": "https://drive.google.com/file/d/1ZrKgKWJwJHiNfHPLf_iGm0VxsNfdg-Rj/view?usp=drive_link", "type": "external", "icon": "fa-solid fa-book" },
-                { "label": "Discrete Math Mid Term", "href": "", "type": "external", "icon": "fa-solid fa-book" },
+                { "label": "Discrete Math Mid Term 1 Solved", "href": "https://drive.google.com/file/d/1UwKgbLX_wLQ8W4KKM1cvDJL8heNFiorC/view?usp=drive_link", "type": "external", "icon": "fa-solid fa-book" },
+                { "label": "Discrete Math Mid Term 2 Solved", "href": "https://drive.google.com/file/d/1srrwJFT0AAv0GF5H3Qms0AoUWbvFxJtw/view?usp=drive_link", "type": "external", "icon": "fa-solid fa-book" },
+                { "label": "Discrete Math Mid Term 3 Solved", "href": "https://drive.google.com/file/d/1tvVo1W_R0qqiwTM2pnxjN0CnQ9vpfa7_/view?usp=drive_link", "type": "external", "icon": "fa-solid fa-book" },
                 { "label": "Discrete Math Summary (Part 2) ", "href": "", "type": "external", "icon": "fa-solid fa-book" },
                 { "label": "Discrete Math Final Exam (Unsolved)", "href": "", "type": "external", "icon": "fa-solid fa-book" },
                 { "label": "Discrete Math Final Exam (Solved)", "href": "", "type": "external", "icon": "fa-solid fa-book" },
