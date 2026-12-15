@@ -192,8 +192,7 @@
               "blurb": "Matrices, vector spaces, eigenvalues",
               "resources": [
                 { "label": "Linear Algebra Summary", "href": "", "type": "external", "icon": "fa-solid fa-book" },
-                { "label": "Linear Algebra Mid Term", "href": "https://drive.google.com/file/d/1oP6vcJRwz9PDQA8qsIgsGyXY8JhcTIWe/view?usp=sharing
-", "type": "external", "icon": "fa-solid fa-book" },
+                { "label": "Linear Algebra Mid Term", "href": "https://drive.google.com/file/d/1oP6vcJRwz9PDQA8qsIgsGyXY8JhcTIWe/view?usp=sharing", "type": "external", "icon": "fa-solid fa-book" },
                 { "label": "Linear Algebra Final Exam (Unsolved)", "href": "", "type": "external", "icon": "fa-solid fa-book" },
                 { "label": "Linear Algebra Final Exam (Solved)", "href": "", "type": "external", "icon": "fa-solid fa-book" }
               ]
